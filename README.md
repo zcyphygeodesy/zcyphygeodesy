@@ -44,7 +44,7 @@ Available online: https://www.zcyphygeodesy.com/en
 
 ## License
 
-All code is released in the spirit of **CC0 1.0 (public domain dedication)**: no copyright restrictions, no permission needed. Citing the source is a courtesy supporting continued open development, never a legal requirement.
+All code is released in the spirit of **CC0 1.0 (public domain dedication)**: no copyright restrictions, no permission needed.  Citing the source is a courtesy supporting continued open development, never a legal requirement. See the [LICENSE](LICENSE) file for the full legal text.
 
 ---
 
