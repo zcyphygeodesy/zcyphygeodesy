@@ -34,7 +34,7 @@ Available online: https://www.zcyphygeodesy.com/en
 | --- | --- |
 | 🌐 官网首页（中文·英文） | https://www.zcyphygeodesy.com |
 | 📄 源代码开放专栏（64 篇模块文章） | https://www.zcyphygeodesy.com/h-col-110.html |
-| 📦 全部代码库（27 个） | https://github.com/zcyphygeodesy?tab=repositories |
+| 📦 全部代码库（28 个） | https://github.com/zcyphygeodesy?tab=repositories |
 | 📑 完整模块目录（64 篇） | [MODULES.zh-CN.md](MODULES.zh-CN.md) |
 
 ## 目录概览（完整 64 篇目录见 [MODULES.zh-CN.md](MODULES.zh-CN.md)）
