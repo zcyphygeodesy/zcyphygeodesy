@@ -1,5 +1,7 @@
 # 📢 Global Announcement / 全球公告
 
+**[English](README.md) | [中文版](README.zh-CN.md)**
+
 > **English** — All source code in this account is **fully open**:
 > free to access, download and use, **no copyright restrictions**.
 > Source attribution is *suggested* (not required). Redistribution, calling/integration, and secondary development are all **encouraged**.
