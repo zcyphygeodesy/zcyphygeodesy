@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824085.svg)](https://doi.org/10.5281/zenodo.25824085)
+
 # 📢 Global Announcement / 全球公告
 
 **[English](README.md) | [中文版](README.zh-CN.md)**
