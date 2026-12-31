@@ -13,8 +13,8 @@
 
 ```
 Zhang, C.Y., Scientific Computing Platform for Geophysical Geodesy
-(PAGravf4.5 / ETideLoad4.5), China Institute of Surveying and Mapping Sciences.
-Available online: https://www.zcyphygeodesy.com
+(PAGravf4.5 / ETideLoad4.5), Chinese Academy of Surveying and Mapping.
+Available online: https://www.zcyphygeodesy.com/en
 ```
 
 ## About / 简介
@@ -45,4 +45,4 @@ All code is released under the **CC0 1.0 Universal (public domain dedication) sp
 
 ---
 
-*Chuanyin Zhang (章传银), China Institute of Surveying and Mapping Sciences*
+*Chuanyin Zhang (章传银), Chinese Academy of Surveying and Mapping*
