@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+authors:
+  - family-names: Zhang
+    given-names: Chuanyin
+    affiliation: "Chinese Academy of Surveying and Mapping"
+    website: "https://www.zcyphygeodesy.com/en/"
+title: "PAGravf4.5 / ETideLoad4.5 — <仓库名> module (win64 Fortran)"
+version: 1.0.0
+date-released: "2027-01-05"
+license: CC0-1.0
+url: "https://github.com/zcyphygeodesy/<仓库名>"
