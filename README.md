@@ -23,7 +23,7 @@ Available online: https://www.zcyphygeodesy.com/en
 | --- | --- |
 | 🌐 Website (English · 中文) | https://www.zcyphygeodesy.com |
 | 📄 Source-code column (64 module articles, formulae & test data) | https://www.zcyphygeodesy.com/h-col-110.html |
-| 📦 All repositories (27) | https://github.com/zcyphygeodesy?tab=repositories |
+| 📦 All repositories (28) | https://github.com/zcyphygeodesy?tab=repositories |
 | 📑 Full module catalog (64 modules) | [MODULES.md](MODULES.md) |
 
 ## Catalog overview (full 64-module catalog in [MODULES.md](MODULES.md))
