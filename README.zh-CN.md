@@ -69,8 +69,6 @@ Available online: https://www.zcyphygeodesy.com/en
 | 陆海完全布格影响严密积分 | [h-nd-48](https://www.zcyphygeodesy.com/h-nd-48.html) | `landseacompleteBouguer` |
 | 地面/海面重力均衡影响积分统一计算 | [h-nd-50](https://www.zcyphygeodesy.com/h-nd-50.html) | — |
 | 空天地海各种场元剩余地形影响球谐综合 | [h-nd-49](https://www.zcyphygeodesy.com/h-nd-49.html) | — |
-| 点质量法重力数据融合 | [h-nd-15](https://www.zcyphygeodesy.com/h-nd-15.html) | — |
-| 近岸船测重力优化 | [h-nd-14](https://www.zcyphygeodesy.com/h-nd-14.html) | — |
 
 ### 二、潮汐、极移与负荷效应
 
@@ -130,7 +128,6 @@ Available online: https://www.zcyphygeodesy.com/en
 | 多源异质不均匀分布加权基函数格网化 | [h-nd-76](https://www.zcyphygeodesy.com/h-nd-76.html) | — |
 | 基于监测量的控制网拟稳平差 | [h-nd-75](https://www.zcyphygeodesy.com/h-nd-75.html) | — |
 | 基于垂直形变格网的地面稳定性变化定量计算 | [h-nd-74](https://www.zcyphygeodesy.com/h-nd-74.html) | — |
-| 大地测量软件与高校教育 | [h-nd-83](https://www.zcyphygeodesy.com/h-nd-83.html) | — |
 
 > **说明**：①目录按官网[源代码开放专栏](https://www.zcyphygeodesy.com/h-col-110.html)整理，另有重力数据融合、高程基准统一等工程理论类文章见官网全站文章分类；②GitHub 仓库对应关系系据各仓库英文自述推断，未逐仓库核对源码，个别模块（标"—"）尚未单独建立仓库，其源码完整收录于官网对应文章与平台安装包。
 
