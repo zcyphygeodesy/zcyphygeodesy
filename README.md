@@ -15,7 +15,7 @@ Available online: https://www.zcyphygeodesy.com/en
 
 ## About
 
-**Scientific Computing Platform for Geophysical Geodesy** (**PAGravf4.5** + **ETideLoad4.5**), developed by Prof. Chuanyin Zhang's team at the Chinese Academy of Surveying and Mapping over more than a decade. **The platform and its core source code have been openly shared for public benefit since September 2021** (bilingual, English and Chinese). PAGravf4.5: ~50 win64 programs, 500+ functional modules. ETideLoad4.5: 50+ win64 programs, 600+ functional modules. Intended for geodesy & Earth sciences, geology & geophysics, surveying engineering & GIS, space & satellite dynamics, and seismology & geodynamics.
+**Scientific Computing Platform for Geophysical Geodesy** (**PAGravf4.5** + **ETideLoad4.5**), developed by Prof. Chuanyin Zhang at the Chinese Academy of Surveying and Mapping over more than a decade. **The platform and its core source code have been openly shared for public benefit since September 2021** (bilingual, English and Chinese). PAGravf4.5: ~50 win64 programs, 500+ functional modules. ETideLoad4.5: 50+ win64 programs, 600+ functional modules. Intended for geodesy & Earth sciences, geology & geophysics, surveying engineering & GIS, space & satellite dynamics, and seismology & geodynamics.
 
 ## Open resources
 
