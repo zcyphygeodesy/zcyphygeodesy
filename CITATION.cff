@@ -5,8 +5,8 @@ authors:
     given-names: Chuanyin
     affiliation: "Chinese Academy of Surveying and Mapping"
     website: "https://www.zcyphygeodesy.com/en/"
-title: "PAGravf4.5 / ETideLoad4.5 — <仓库名> module (win64 Fortran)"
+title: "Scientific Computing Platform for Geophysical Geodesy (PAGravf4.5 / ETideLoad4.5) — Global Announcement and Open-Source Catalog"
 version: 1.0.0
-date-released: "2027-01-05"
+date-released: "2026-12-31"
 license: CC0-1.0
-url: "https://github.com/zcyphygeodesy/<仓库名>"
+url: "https://github.com/zcyphygeodesy/zcyphygeodesy"
