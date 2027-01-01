@@ -2,7 +2,7 @@
 
 # 📢 Global Announcement 
 
-**(README.md)**
+**README.md**
 
 > **All source code in this account is fully open**: free to access, download and use, **no copyright restrictions**.
 > Source attribution is *suggested* (not required). Redistribution, calling/integration, and secondary development are all **encouraged**.
