@@ -1,8 +1,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824085.svg)](https://doi.org/10.5281/zenodo.25824085)
 
-# 📢 全球公告（中文版）/ Global Announcement
+# 📢 全球公告（中文版）
 
-**[中文版](README.zh-CN.md) | [English](README.md)**
+**[中文版](README.zh-CN.md)**
 
 > **本账号下的全部源代码完全开放**：自由获取、自由使用，**无版权限制**。
 > 建议（但不强制）注明来源署名。**欢迎转发、调用和二次开发。**
