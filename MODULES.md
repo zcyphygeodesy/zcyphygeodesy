@@ -1,4 +1,4 @@
-# Open Source Module Catalog (64 modules) / 开放源码模块目录
+# Open Source Module Catalog (64 modules) 
 
 > This catalog mirrors the official [source-code column](https://www.zcyphygeodesy.com/h-col-110.html) on the website (engineering-theory articles are not listed; see the full site article classification).
 > Each official article page includes: module name, basic functions, geophysical models, DOS test program codes, module source code, called module source code, and algorithm formulae.
