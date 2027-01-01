@@ -1,8 +1,8 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25824085.svg)](https://doi.org/10.5281/zenodo.25824085)
 
-# 📢 Global Announcement / 全球公告
+# 📢 Global Announcement 
 
-**[English](README.md) | [中文版](README.zh-CN.md)**
+**[English](README.md)**
 
 > **All source code in this account is fully open**: free to access, download and use, **no copyright restrictions**.
 > Source attribution is *suggested* (not required). Redistribution, calling/integration, and secondary development are all **encouraged**.
@@ -23,7 +23,7 @@ Available online: https://www.zcyphygeodesy.com/en
 
 | Resource | Entry |
 | --- | --- |
-| 🌐 Website (English · 中文) | https://www.zcyphygeodesy.com |
+| 🌐 Website | https://www.zcyphygeodesy.com/en |
 | 📄 Source-code column (64 module articles, formulae & test data) | https://www.zcyphygeodesy.com/h-col-110.html |
 | 📦 All repositories (28) | https://github.com/zcyphygeodesy?tab=repositories |
 | 📑 Full module catalog (64 modules) | [MODULES.md](MODULES.md) |
@@ -48,5 +48,5 @@ All code is released in the spirit of **CC0 1.0 (public domain dedication)**: no
 
 ---
 
-*Chuanyin Zhang (章传银), Chinese Academy of Surveying and Mapping*
-*Website: https://www.zcyphygeodesy.com ｜ GitHub: https://github.com/zcyphygeodesy*
+*Chuanyin Zhang, Chinese Academy of Surveying and Mapping*
+*Website: https://www.zcyphygeodesy.com/en ｜ GitHub: https://github.com/zcyphygeodesy*
