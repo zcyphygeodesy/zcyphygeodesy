@@ -1,6 +1,6 @@
 # Open Source Module Catalog (64 modules) 
 
-> This catalog mirrors the official [source-code column](https://www.zcyphygeodesy.com/h-col-110.html) on the website (engineering-theory articles are not listed; see the full site article classification).
+> This catalog mirrors the official [source-code column](https://www.zcyphygeodesy.com/en/h-msgBoard.html) on the website (engineering-theory articles are not listed; see the full site article classification).
 > Each official article page includes: module name, basic functions, geophysical models, DOS test program codes, module source code, called module source code, and algorithm formulae.
 > Article URL pattern: `https://www.zcyphygeodesy.com/h-nd-<ID>.html` (article pages are on the Chinese site, which carries the authoritative algorithm formulae and test data; English usage notes are in each GitHub repository README).
 > The repository correspondence is inferred from each repository's English self-description and has not been verified repository-by-repository; modules marked "—" have no standalone repository yet, and their source code is fully included in the official article pages and the platform installation packages.
